@@ -14,7 +14,7 @@ mv composer.phar /usr/local/bin/composer
 
 ในส่วนของ Windows คุณสามารถดาวน์โหลดไฟล์ไปติดตั้งได้เลย [Composer-Setup.exe](https://getcomposer.org/Composer-Setup.exe) และสามารถอ่านรายละเอียดการใช้งานเพิ่มเติมได้ที่นี่ [Composer Documentation](https://getcomposer.org/doc/) ไม่ว่าจะเป็นการติดตั้งหรือปัญหาการใช้งานต่างๆ
 
-หลังจากติดตั้ง Composer เสร็จให้คุณรันคำสั่งด้านล่างนี้เพื่อทำการอัพเดทตัว Composer:
+หลังจากติดตั้ง Composer เสร็จ ให้คุณรันคำสั่งด้านล่างนี้ เพื่อทำการอัพเดทตัว Composer:
 ```
 composer self-update
 ```
