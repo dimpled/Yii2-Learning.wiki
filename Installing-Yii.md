@@ -75,11 +75,10 @@ Apply the above migration? (yes|no) [no]:
 ให้เราตอบ yes
 
 4.ทดลองเข้าใช้งานที่
-
+```
 frontend : http://localhost/yii-application/frontend/web/index.php
-
 backend : http://localhost/yii-application/backend/web/index.php
-
+```
 5.การ login เราต้องทำการลงทะเบียนเข้าใช้งานก่อนที่ http://localhost/yii-application/frontend/web/index.php?r=site/signup จากนั้นกรอก username & password แล้วกด Signup แล้วค่อย login ด้วย username & password ที่เราได้ลงทะเบียนไป
 
 ## ติดตั้งโดยดาวน์โหลดไฟล์มาติดตั้งเอง
