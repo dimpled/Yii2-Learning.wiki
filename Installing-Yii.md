@@ -80,7 +80,7 @@ frontend : http://localhost/yii-application/frontend/web/index.php
 
 backend : http://localhost/yii-application/backend/web/index.php
 
-## ติดตั้งโดยดาวโหลดไฟล์มาติดตั้งเอง
+## ติดตั้งโดยดาวน์โหลดไฟล์มาติดตั้งเอง
 
 1. ดาวน์โหลดไฟล์จาก [http://www.yiiframework.com/download/](http://www.yiiframework.com/download/)
 2. แตกซิบไฟล์ออกมาแล้วนำไปวางที่ htdocs ของเรา
